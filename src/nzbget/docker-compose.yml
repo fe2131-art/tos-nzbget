@@ -1,0 +1,69 @@
+version: "3.8"
+
+# NZBGet 26.3 (package #569): efficient open-source Usenet
+# downloader, official nzbgetcom/nzbget Docker Hub image,
+# version-pinned to v26.3 for amd64 and arm64 (verified from
+# the registry index: tag digest f451d98066cb, about 38 MB per
+# architecture), not latest. A single container downloads NZB
+# files from Usenet, verifies, repairs and unpacks them.
+# /config holds nzbget.conf (created on first start from the
+# image default) and the generated initial password file;
+# /downloads holds incomplete and completed downloads. Both
+# live in the TOS data folder and persist across restarts.
+# Web UI only (the image listens on 6789, binds 0.0.0.0 by
+# default). No other port is published.
+# Downloading requires a Usenet (NNTP) server account that the
+# user provides in Settings > News-Servers; without one NZBGet
+# cannot download anything (see the .lang). The automatic update
+# check is disabled by default (UpdateCheck=none is written into
+# the first-start config below); NZBGet sends no telemetry.
+# No fixed default password: the upstream default (nzbget /
+# tegbzn6789) is never used. The entrypoint below generates a
+# random password on first start, saves it in the data folder
+# (config/.nzbget-password, mode 600), writes it into the
+# first-start config (replacing the upstream default value in
+# the file) and passes it to the image's own entrypoint as
+# NZBGET_PASS; later starts reuse the saved file. Sign in as
+# nzbget with that value, then change it in Settings >
+# Security. No secret is baked into this file.
+# PUID / PGID 1000:1000: the image creates a non-root user
+# (uid 1000, group users) and its entrypoint drops privileges
+# to that user with su-exec when the container starts as root,
+# or runs the daemon directly as the invoking user when it
+# already runs as uid 1000, so with user: "1000:1000" no root
+# step is taken. The daemon never needs /proc, /sys, privileged
+# mode, host networking or devices.
+# Healthcheck: the image ships no HEALTHCHECK, but it is Alpine
+# with busybox wget, so the compose adds one. GET / answers 200
+# from loopback without a login because the image config sets
+# AuthorizedIP=127.0.0.1; logins from the LAN still need the
+# generated password. Proxy variables are unset first so the
+# probe always goes directly to loopback.
+
+services:
+  __APP_ID__:
+    image: nzbgetcom/nzbget:v26.3
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/config
+      - /Volume1/DockerAppData/__APP_ID__/data/downloads:/downloads
+    ports:
+      - "19135:6789"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - PUID=1000
+      - PGID=1000
+    user: "1000:1000"
+    entrypoint: ["sh", "-c", "mkdir -p /config /downloads; if [ ! -s /config/.nzbget-password ]; then head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /config/.nzbget-password && chmod 600 /config/.nzbget-password; fi; if [ ! -f /config/nzbget.conf ]; then cp /app/nzbget/share/nzbget/nzbget.conf /config/nzbget.conf && sed -i 's/^UpdateCheck=.*/UpdateCheck=none/' /config/nzbget.conf && sed -i \"s/^ControlPassword=.*/ControlPassword=$$(cat /config/.nzbget-password)/\" /config/nzbget.conf; fi; NZBGET_USER=nzbget; NZBGET_PASS=$$(cat /config/.nzbget-password); export NZBGET_USER NZBGET_PASS; exec /entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:6789/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 19135
+    protocol: http

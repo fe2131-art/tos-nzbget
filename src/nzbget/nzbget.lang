@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the NZBGet TOS 7 Docker application.
+# File name MUST be: nzbget.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet 是一款高效的开源 Usenet 下载器：它使用 NZB 文件从 Usenet 新闻组下载二进制内容，并自动校验、修复和解压。基于官方 nzbgetcom/nzbget Docker Hub 镜像打包（GPL-2.0）。单个容器运行；配置和下载文件保存在挂载的数据文件夹中，重启后依然保留。下载需要您在“设置 > 新闻服务器”中提供一个 Usenet（NNTP）服务器账号；没有账号就无法下载任何内容。没有固定的默认密码：请以 nzbget 登录，初始密码为首次启动时随机生成并保存在数据文件夹中（config/.nzbget-password），然后在“设置 > 安全”中修改。服务器以用户 1000 运行。自动更新检查默认已禁用。它使用明文 HTTP，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 38 MB。"
+
+[zh-hk]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet 是一款高效的開源 Usenet 下載器：它使用 NZB 檔案從 Usenet 新聞組下載二進制內容，並自動校驗、修復和解壓。基於官方 nzbgetcom/nzbget Docker Hub 映像打包（GPL-2.0）。單個容器運行；配置和下載檔案保存在掛載的數據文件夾中，重新啟動後依然保留。下載需要您在「設定 > 新聞伺服器」中提供一個 Usenet（NNTP）伺服器帳號；沒有帳號就無法下載任何內容。沒有固定的預設密碼：請以 nzbget 登錄，初始密碼為首次啟動時隨機生成並保存在數據文件夾中（config/.nzbget-password），然後在「設定 > 安全」中修改。伺服器以用戶 1000 運行。自動更新檢查預設已禁用。它使用明文 HTTP，請僅在可信局域網中使用，切勿暴露到互聯網。首次下載約 38 MB。"
+
+[en-us]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[ko-kr]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet은 효율적인 오픈소스 Usenet 다운로더입니다. NZB 파일을 이용해 Usenet 뉴스그룹에서 바이너리 콘텐츠를 다운로드하고, 자동으로 검증·복구·압축 해제합니다. 공식 nzbgetcom/nzbget Docker Hub 이미지(GPL-2.0)를 기반으로 패키징했습니다. 단일 컨테이너로 동작하며, 설정과 다운로드 파일은 마운트된 데이터 폴더에 저장되어 재시작 후에도 유지됩니다. 다운로드하려면 설정 > 뉴스 서버에 Usenet(NNTP) 서버 계정을 직접 입력해야 하며, 계정이 없으면 아무것도 다운로드할 수 없습니다. 고정된 기본 비밀번호는 없습니다. nzbget으로 로그인하되, 초기 비밀번호는 첫 시작 시 무작위로 생성되어 데이터 폴더(config/.nzbget-password)에 저장되므로, 이후 설정 > 보안에서 변경하세요. 서버는 사용자 1000으로 실행됩니다. 자동 업데이트 확인은 기본적으로 비활성화되어 있습니다. 일반 HTTP로 제공되므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 38 MB."
+
+[ja-jp]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet は効率的なオープンソースの Usenet ダウンローダです。NZB ファイルを使って Usenet ニュースグループからバイナリコンテンツをダウンロードし、自動で検証・修復・展開します。公式 nzbgetcom/nzbget Docker Hub イメージ（GPL-2.0）を基にパッケージ化しました。単一コンテナで動作し、設定とダウンロードはマウントされたデータフォルダに保存されて再起動後も残ります。ダウンロードには「設定 > ニュースサーバー」で Usenet（NNTP）サーバーのアカウントをご自身で登録する必要があり、アカウントがなければ何もダウンロードできません。固定の既定パスワードはありません。nzbget でサインインし、初回起動時にランダム生成されてデータフォルダに保存された初期パスワード（config/.nzbget-password）を使い、「設定 > セキュリティ」で変更してください。サーバーはユーザー 1000 で実行されます。自動更新チェックは既定で無効です。平文 HTTP で提供されるため、信頼できる LAN でのみ使い、インターネットに公開しないでください。初回ダウンロード約 38 MB。"
+
+[de-de]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet ist ein effizienter Open-Source-Usenet-Downloader: Er lädt Binärinhalte aus Usenet-Newsgroups anhand von NZB-Dateien herunter, mit automatischer Prüfung, Reparatur und Entpackung. Paketiert aus dem offiziellen nzbgetcom/nzbget-Docker-Hub-Image (GPL-2.0). Läuft in einem einzigen Container; Konfiguration und Downloads liegen im eingehängten Datenordner und bleiben nach Neustarts erhalten. Zum Herunterladen ist ein Usenet-Konto (NNTP-Server) erforderlich, das Sie unter Einstellungen > News-Server selbst eintragen; ohne Konto kann NZBGet nichts herunterladen. Es gibt kein festes Standardpasswort: Melden Sie sich als nzbget mit dem zufällig erzeugten Anfangspasswort an, das im Datenordner gespeichert ist (config/.nzbget-password), und ändern Sie es unter Einstellungen > Sicherheit. Der Server läuft als Benutzer 1000. Die automatische Update-Prüfung ist standardmäßig deaktiviert. Er liefert nur einfaches HTTP, verwenden Sie ihn daher nur in einem vertrauenswürdigen LAN und stellen Sie ihn niemals ins Internet. Erster Download ca. 38 MB."
+
+[fr-fr]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet est un téléchargeur Usenet open source et efficace : il télécharge du contenu binaire depuis les newsgroups Usenet à l'aide de fichiers NZB, avec vérification, réparation et décompression automatiques. Package créé à partir de l'image Docker Hub officielle nzbgetcom/nzbget (GPL-2.0). Il fonctionne dans un seul conteneur ; la configuration et les téléchargements vivent dans le dossier de données monté et persistent après les redémarrages. Le téléchargement exige un compte de serveur Usenet (NNTP) que vous fournissez dans Paramètres > Serveurs de news ; sans compte, NZBGet ne peut rien télécharger. Il n'y a pas de mot de passe par défaut fixe : connectez-vous en tant que nzbget avec le mot de passe initial généré aléatoirement et enregistré dans le dossier de données (config/.nzbget-password), puis changez-le dans Paramètres > Sécurité. Le serveur fonctionne en tant qu'utilisateur 1000. La vérification automatique des mises à jour est désactivée par défaut. Il sert du HTTP en clair, utilisez-le uniquement sur un réseau local de confiance et ne l'exposez jamais à Internet. Premier téléchargement environ 38 Mo."
+
+[it-it]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet è un downloader Usenet open source ed efficiente: scarica contenuti binari dai newsgroup Usenet usando file NZB, con verifica, riparazione e decompressione automatiche. Pacchetto basato sull'immagine Docker Hub ufficiale nzbgetcom/nzbget (GPL-2.0). Funziona in un unico container; configurazione e download risiedono nella cartella dati montata e persistono dopo i riavvii. Per scaricare serve un account di un server Usenet (NNTP) che fornisci in Impostazioni > Server news; senza account, NZBGet non può scaricare nulla. Non esiste una password predefinita fissa: accedi come nzbget con la password iniziale generata casualmente e salvata nella cartella dati (config/.nzbget-password), poi cambiala in Impostazioni > Sicurezza. Il server viene eseguito come utente 1000. Il controllo automatico degli aggiornamenti è disattivato per impostazione predefinita. Serve HTTP in chiaro, quindi usalo solo su una LAN fidata e non esporlo mai a Internet. Primo download circa 38 MB."
+
+[es-es]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet es un descargador Usenet de código abierto y eficiente: descarga contenido binario de los grupos de noticias Usenet mediante archivos NZB, con verificación, reparación y descompresión automáticas. Empaquetado a partir de la imagen oficial de Docker Hub nzbgetcom/nzbget (GPL-2.0). Funciona en un solo contenedor; la configuración y las descargas viven en la carpeta de datos montada y persisten tras los reinicios. Descargar requiere una cuenta de servidor Usenet (NNTP) que usted proporciona en Ajustes > Servidores de noticias; sin cuenta, NZBGet no puede descargar nada. No hay una contraseña predeterminada fija: inicie sesión como nzbget con la contraseña inicial generada aleatoriamente y guardada en la carpeta de datos (config/.nzbget-password), y luego cámbiela en Ajustes > Seguridad. El servidor se ejecuta como usuario 1000. La comprobación automática de actualizaciones está desactivada por defecto. Sirve HTTP sin cifrar, así que úselo solo en una LAN de confianza y nunca lo exponga a Internet. Primera descarga de unos 38 MB."
+
+[hu-hu]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[pl-pl]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[tr-tr]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[ru-ru]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet — эффективный Usenet-загрузчик с открытым исходным кодом: он скачивает бинарный контент из групп новостей Usenet по NZB-файлам с автоматической проверкой, восстановлением и распаковкой. Собран из официального образа Docker Hub nzbgetcom/nzbget (GPL-2.0). Работает в одном контейнере; конфигурация и загрузки хранятся в смонтированной папке данных и сохраняются после перезапусков. Для скачивания нужна учётная запись Usenet-сервера (NNTP), которую вы указываете в «Настройки > Серверы новостей»; без неё NZBGet ничего не скачает. Фиксированного пароля по умолчанию нет: войдите как nzbget со случайно сгенерированным начальным паролем, сохранённым в папке данных (config/.nzbget-password), а затем смените его в «Настройки > Безопасность». Сервер работает от пользователя 1000. Автоматическая проверка обновлений по умолчанию отключена. Работает по обычному HTTP, поэтому используйте только в доверенной локальной сети и никогда не открывайте в интернет. Первая загрузка около 38 МБ."
+
+[pt-pt]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "O NZBGet é um descarregador Usenet de código aberto e eficiente: descarrega conteúdo binário de grupos de notícias Usenet usando ficheiros NZB, com verificação, reparação e descompressão automáticas. Empacotado a partir da imagem oficial do Docker Hub nzbgetcom/nzbget (GPL-2.0). Funciona num único contentor; a configuração e os descarregamentos ficam na pasta de dados montada e persistem após reinícios. Descarregar exige uma conta de servidor Usenet (NNTP) que o utilizador indica em Definições > Servidores de notícias; sem conta, o NZBGet não consegue descarregar nada. Não há palavra-passe predefinida fixa: inicie sessão como nzbget com a palavra-passe inicial gerada aleatoriamente e guardada na pasta de dados (config/.nzbget-password) e depois altere-a em Definições > Segurança. O servidor corre como utilizador 1000. A verificação automática de atualizações está desativada por predefinição. Serve HTTP simples, por isso use-o apenas numa LAN de confiança e nunca o exponha à Internet. Primeira transferência de cerca de 38 MB."
+
+[cs-cz]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[da-dk]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[nl-nl]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is een efficiënte open-source Usenet-downloader: hij downloadt binaire inhoud uit Usenet-nieuwsgroepen met NZB-bestanden, met automatische verificatie, reparatie en uitpakken. Verpakt uit de officiële nzbgetcom/nzbget Docker Hub-image (GPL-2.0). Draait in één enkele container; configuratie en downloads staan in de gemounte datamap en blijven behouden na herstarts. Downloaden vereist een Usenet-account (NNTP-server) dat u zelf opgeeft in Instellingen > Nieuwsservers; zonder account kan NZBGet niets downloaden. Er is geen vast standaardwachtwoord: meld u aan als nzbget met het willekeurig gegenereerde beginwachtwoord dat in de datamap staat (config/.nzbget-password) en wijzig het daarna in Instellingen > Beveiliging. De server draait als gebruiker 1000. De automatische updatecontrole is standaard uitgeschakeld. Hij serveert gewone HTTP, dus gebruik hem alleen op een vertrouwd LAN en stel hem nooit bloot aan het internet. Eerste download ongeveer 38 MB."
+
+[nb-no]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[sv-se]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[el-gr]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[ro-ro]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[th-th]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[vi-vn]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[id-id]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[ar-sa]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
+
+[he-il]
+name = "NZBGet"
+auth = "__PUBLISHER__"
+descript = "NZBGet is an efficient open-source Usenet downloader: it downloads binary content from Usenet newsgroups using NZB files, with automatic verification, repair and unpacking. Packaged from the official nzbgetcom/nzbget Docker Hub image (GPL-2.0). It runs in a single container; configuration and downloads live in the mounted data folder and persist across restarts. Downloading requires a Usenet (NNTP) server account that you provide in Settings > News-Servers; without one, NZBGet cannot download anything. There is no fixed default password: sign in as nzbget with the randomly generated initial password saved in the data folder (config/.nzbget-password), then change it in Settings > Security. The server runs as user 1000. The automatic update check is disabled by default. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 38 MB."
